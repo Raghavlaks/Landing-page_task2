@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task-2</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
+
+  <style>
+    html,
+    body {
+      font-family: "Righteous", sans-serif;
+      font-weight: 100;
+      font-style: normal;
+    }
+  </style>
+
+</head>
+
+<body>
+
+
+  <header class="w-full h-full border-b border-slate-200 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <nav class="flex items-center justify-between h-16">
+        <div class="flex items-center gap-3">
+          <img src="./Images/logo 2.svg" alt="" class="w-30 h-20 items-center justify-center">
+        </div>
+
+        <ul class="hidden md:flex items-center gap-8 text-sm font-semibold">
+          <li><a class="text-slate-700 hover:cursor-pointer hover:text-indigo-600 transition">Home</a></li>
+          <li><a class="text-slate-600 hover:cursor-pointer hover:text-indigo-600 transition">About</a></li>
+          <li><a class="text-slate-600 hover:cursor-pointer hover:text-indigo-600 transition">Courses</a></li>
+          <li><a class="text-slate-600 hover:cursor-pointer hover:text-indigo-600 transition">Contact</a></li>
+        </ul>
+
+        <div class="flex gap-2 sm:flex items-center gap-8">
+          <div class=" hidden sm:flex items-center gap-2">
+            <div
+              class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-500 bg-contain hover:bg-slate-200 hover:cursor-pointer">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+              </svg>
+            </div>
+            <div
+              class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-500 bg-contain hover:bg-slate-200 hover:cursor-pointer">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+              </svg>
+            </div>
+            <div
+              class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-500 bg-contain hover:bg-slate-200 hover:cursor-pointer">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+              </svg>
+            </div>
+          </div>
+
+          <button
+            class="sm:inline text-sm text-slate-700 hover:text-indigo-900 cursor-pointer transition underline font-semibold">Login</button>
+
+          <button
+            class="sm:inline px-4 py-2 rounded-xl bg-gradient-to-r from-[#083F9B] to-[#7F56D9] text-[#ffffff] font-semibold hover:opacity-90 transition cursor-pointer">
+            Signup
+          </button>
+
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="relative">
+    <div class="w-full" style="background: linear-gradient( 150deg,#9982cb, #6524cd, #4a42dc );">
+      <div class="max-w-6xl mx-auto px-6 md:py-20 py-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+          <!-- left side hero section-->
+          <div class="text-white space-y-6">
+            <div class="text-xs tracking-wider text-white/80">SUCCESFUL COACHES ARE VISIONARIES</div>
+            <h1 class="text-3xl md:text-5xl font-extrabold leading-tight max-w-xl">
+              Good <span class="text-[#3e35de]">coaching</span> is good teaching & nothing else.
+            </h1>
+            <div class="flex flex-wrap gap-4">
+              <a
+                class="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-tr border border-white/20 text-white font-semibold hover:bg-white/20 transition">View
+                Courses</a>
+              <a class="inline-flex items-center gap-2 px-5 py-3 rounded-lg text-white hover:bg-white/5 transition">Get
+                Free Consultation</a>
+            </div>
+
+            <div class=" mt-2 flex items-center gap-4">
+              <div class="flex-1 bg-white rounded-lg p-2 shadow-sm max-w-sm">
+                <div class="flex items-center gap-2">
+                  <input placeholder="What do you want to learn today?" class="flex-1 text-[#4F547B] outline-none" />
+                  <button class="px-4 py-2 rounded-md bg-indigo-600 text-white">Search</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- right side hero section -->
+          <div
+            class="hidden 2xl:flex w-60 absolute top-18 right-144 font-regular items-start gap-2 z-30 text-white text-xs font-light">
+            <img src="./Images/quote.svg" class="w-[13px]">
+            <div>
+              Shyam <br>
+              In a coaching role, you ask the questions and rely more on your staff, who become
+              the experts, to provide the information.
+            </div>
+          </div>
+
+          <div
+            class="hidden lg:flex absolute bottom-0 right-50 w-[420px] h-[420px] bg-white blur-3xl rounded-full z-10">
+          </div>
+
+          <div class="hidden lg:flex absolute bottom-0 right-70 z-20">
+            <img src="./Images/brunette-woman-hugging-laptop 1.png" class="w-[300px]" />
+          </div>
+          <div class="hidden 2xl:flex absolute bottom-0 right-194 z-20">
+            <img src="./Images/hero-image -1.svg" class="lg:w-[160px]" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+  <section class=" p-6 bg-gradient-to-r from-[#3B0DCA] to-[#8485E1]">
+    <div class="flex flex-wrap justify-between items-center justify-center gap-16 ">
+      <div> <img src="./Images/spotify.svg" class="w-30"></div>
+      <div> <img src="./Images/amazon.svg" class="w-30""></div>
+      <div> <img src=" ./Images/spotify-3.svg" class="w-30"></div>
+      <div> <img src="./Images/cisco-4.svg" class="w-30"></div>
+      <div> <img src="./Images/logitech.svg" class="w-30"></div>
+      <div> <img src="./Images/amazon.svg" class="w-30"></div>
+    </div>
+  </section>
+
+  <!--3rd section - Featured -->
+  <section class="bg-gradient-to-b from-[#FFFFFF] to-[#D9ECFF] py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-8">
+        <h2 class="text-4xl font-semibold">Featured <span class="text-indigo-600">Course</span></h2>
+        <h2 class="text-slate-500 mt-2 tracking-wider">The feature courses are we invented our teaching part</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="bg-white rounded-xl hover:shadow-md transition">
+          <div class="bg-slate-100 rounded-t-xl overflow-hidden flex items-center justify-center">
+            <span class="text-slate-400"> <img src="./Images/course-1.svg"></span>
+          </div>
+          <div class="flex items-center justify-between text-sm">
+            <p class="mt-4 font-regular text-slate-400 text-sm px-4">1,957 Students</p>
+            <p class="mt-4 font-regular text-slate-400 text-sm px-4">01h 59m</p>
+
+          </div>
+          <h4 class="text-slate-800 mt-2 font-semibold px-4">Motion Graphics: Create a Nice
+            Typography Animation</h4>
+          <div class="mt-4 flex items-center justify-between text-sm">
+            <div class="text-slate-600 font-semibold px-4 pb-2">Rs. 499</div>
+            <div class="text-slate-400 px-4 pb-4"><svg xmlns="http://www.w3.org/2000/svg" fill="none"
+                viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+              </svg></div>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-xl hover:shadow-md transition">
+          <div class="bg-slate-100 rounded-t-xl overflow-hidden flex items-center justify-center">
+            <span class="text-slate-400"> <img src="./Images/course-2.svg"></span>
+          </div>
+          <div class="flex items-center justify-between text-sm">
+            <p class="mt-4 font-regular text-slate-400 text-sm px-4">9,575 Students</p>
+            <p class="mt-4 font-regular text-slate-400 text-sm px-4">01h 59m</p>
+
+          </div>
+          <h4 class="text-slate-800 mt-2 font-semibold px-4">Advance PHP knowledge with JS to
+            make smart web</h4>
+          <div class="mt-4 flex items-center justify-between text-sm">
+            <div class="text-slate-600 font-semibold px-4 pb-2">Rs. 499</div>
+            <div class="text-slate-400 px-4 pb-4"><svg xmlns="http://www.w3.org/2000/svg" fill="none"
+                viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+              </svg></div>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-xl hover:shadow-md transition">
+          <div class="bg-slate-100 rounded-t-xl overflow-hidden flex items-center justify-center">
+            <span class="text-slate-400"> <img src="./Images/course-3.svg"></span>
+          </div>
+          <div class="flex items-center justify-between text-sm">
+            <p class="mt-4 font-regular text-slate-400 text-sm px-4">2957 Students</p>
+            <p class="mt-4 font-regular text-slate-400 text-sm px-4">02h 49m</p>
+
+          </div>
+          <h4 class="text-slate-800 mt-2 font-semibold px-4">Education Software and PHP and JS
+            System Script</h4>
+          <div class="mt-4 flex items-center justify-between text-sm">
+            <div class="text-slate-600 font-semibold px-4 pb-2">Rs. 499</div>
+            <div class="text-slate-400 px-4 pb-4"><svg xmlns="http://www.w3.org/2000/svg" fill="none"
+                viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+              </svg></div>
+          </div>
+        </article>
+
+
+        <article class="bg-white rounded-xl hover:shadow-md transition">
+          <div class="bg-slate-100 rounded-t-xl overflow-hidden flex items-center justify-center">
+            <span class="text-slate-400"> <img src="./Images/course-4.svg"></span>
+          </div>
+          <div class="flex items-center justify-between text-sm">
+            <p class="mt-4 font-regular text-slate-400 text-sm px-4">5,457 Students</p>
+            <p class="mt-4 font-regular text-slate-400 text-sm px-4">01h 49m</p>
+
+          </div>
+          <h4 class="text-slate-800 mt-2 font-semibold px-4">The Complete Financial Analyst
+            Training & Investing</h4>
+          <div class="mt-4 flex items-center justify-between text-sm">
+            <div class="text-slate-600 font-semibold px-4 pb-2">Rs. 499</div>
+            <div class="text-slate-400 px-4 pb-4"><svg xmlns="http://www.w3.org/2000/svg" fill="none"
+                viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+              </svg></div>
+          </div>
+        </article>
+
+
+        <article class="bg-white rounded-xl hover:shadow-md transition">
+          <div class="bg-slate-100 rounded-t-xl overflow-hidden flex items-center justify-center">
+            <span class="text-slate-400"> <img src="./Images/course-5.svg"></span>
+          </div>
+          <div class="flex items-center justify-between text-sm">
+            <p class="mt-4 font-regular text-slate-400 text-sm px-4">595 Students</p>
+            <p class="mt-4 font-regular text-slate-400 text-sm px-4">01h 49m</p>
+
+          </div>
+          <h4 class="text-slate-800 mt-2 font-semibold px-4">Marketing 2023: Complete Guide To
+            Instagram Growth</h4>
+          <div class="mt-4 flex items-center justify-between text-sm">
+            <div class="text-slate-600 font-semibold px-4 pb-2">Rs. 499</div>
+            <div class="text-slate-400 px-4 pb-4"><svg xmlns="http://www.w3.org/2000/svg" fill="none"
+                viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+              </svg></div>
+          </div>
+        </article>
+
+
+        <article class="bg-white rounded-xl hover:shadow-md transition">
+          <div class="bg-slate-100 rounded-t-xl overflow-hidden flex items-center justify-center">
+            <span class="text-slate-400"> <img src="./Images/course-6.svg"></span>
+          </div>
+          <div class="flex items-center justify-between text-sm">
+            <p class="mt-4 font-regular text-slate-400 text-sm px-4">458 Students</p>
+            <p class="mt-4 font-regular text-slate-400 text-sm px-4">03h 00m</p>
+
+          </div>
+          <h4 class="text-slate-800 mt-2 font-semibold px-4">Learn 3D Modelling and Design
+            for Beginners</h4>
+          <div class="mt-4 flex items-center justify-between text-sm">
+            <div class="text-slate-600 font-semibold px-4 pb-2">Rs. 499</div>
+            <div class="text-slate-400 px-4 pb-4"><svg xmlns="http://www.w3.org/2000/svg" fill="none"
+                viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+              </svg></div>
+          </div>
+        </article>
+      </div>
+      <div class="text-center mt-8">
+        <a
+          class="inline-flex items-center px-6 py-3 rounded-xl bg-gradient-to-r from-[#083F9B] to-[#7F56D9] text-[#ffffff] font-semibold hover:opacity-90 transition cursor-pointer">Explore
+          courses</a>
+      </div>
+    </div>
+  </section>
+  <!-- Why to learn course  -->
+  <section class="py-16 bg-gradient-to-r from-[#739FE8] to-[#4F18CA]">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-8">
+        <h2 class="text-4xl font-semibold text-white">Why <span class="text-indigo-600">learn</span> with our
+          courses? </h2>
+        <h2 class="text-white mt-2 tracking-wider">We are providing the best courses and top classes.And extradinery
+          placement training</h2>
+      </div>
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="p-10 text-white">
+          <div class="flex flex-wrap justify-between gap-8 items-center justify-center">
+            <div class="text-center">
+              <div class="mx-auto w-14 h-14 flex items-center justify-center mb-4"><img src="./Images/learn.svg" alt="">
+              </div>
+              <h4 class="mt-2 font-semibold">01. Learn</h4>
+              <p class="text-white/90 mt-2 w-66">Learn continually. There is always
+                “one more thing”to learn..</p>
+            </div>
+            <div class="text-center hidden xl:block">
+              <div class=""><img src="./Images/divider.svg" alt=""></div>
+            </div>
+            <div class="text-center">
+              <div class="mx-auto w-14 h-14 flex items-center justify-center mb-4"><img src="./Images/graduate.svg"
+                  alt="">
+              </div>
+              <h4 class="mt-2 font-semibold">02. Graduate</h4>
+              <p class="text-white/90 mt-2">Be bold,be courageous,
+                be your best.</p>
+            </div>
+
+            <div class="text-center hidden xl:block">
+              <div><img src="./Images/divider.svg" alt=""></div>
+            </div>
+
+            <div class="text-center">
+              <div class="mx-auto w-14 h-14 flex items-center justify-center mb-4"><img src="./Images/work.svg" alt="">
+              </div>
+              <h4 class="mt-2 font-semibold">03. Work</h4>
+              <p class="text-white/90 mt-2 w-70">Great companies are built in
+                the office,with hard work put
+                in by team.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+  </section>
+
+
+  <!-- Top Categories section -->
+  <section class="py-12 pb-24 bg-slate-50 bg-gradient-to-b from-[#FFFFFF] to-[#D9ECFF]">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-6">
+        <h2 class="text-4xl font-semibold text-black">Top <span class="text-indigo-600">Categories</span></h2>
+        <h2 class="text-[#4E596B] mt-2 tracking-wider font-semibold">100+ unique online course list designs</h2>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 py-10">
+        <div
+          class="bg-white rounded-xl p-4 text-center shadow-sm h-[250px] flex flex-col items-center justify-center gap-12 hover:shadow-lg transition, cursor-pointer">
+          <img src="./Images/digital marketing.svg" alt="digital" class="w-14 h-14 object-contain" />
+          <div class="font-semibold text-slate-900">Digital Marketing</div>
+          <div class="text-sm text-slate-500 font-semibold">25 Courses</div>
+        </div>
+
+        <div
+          class="bg-white rounded-xl p-4 text-center shadow-sm h-[250px] flex flex-col items-center justify-center gap-12 hover:shadow-lg transition, cursor-pointer">
+          <img src="./Images/web dev.svg" alt="web dev" class="w-14 h-14 object-contain" />
+          <div class="font-semibold text-slate-900">Web Development</div>
+          <div class="text-sm text-slate-500 font-semibold">16 Courses</div>
+        </div>
+
+        <div
+          class="bg-white rounded-xl p-4 text-center shadow-sm h-[250px] flex flex-col items-center justify-center gap-12 hover:shadow-lg transition, cursor-pointer">
+          <img src="./Images/art.svg" alt="art" class="w-14 h-14 object-contain" />
+          <div class="font-semibold text-slate-900">Art & Humanities</div>
+          <div class="text-sm text-slate-500 font-semibold">76 Courses</div>
+        </div>
+
+        <div
+          class="bg-white rounded-xl p-4 text-center shadow-sm h-[250px] flex flex-col items-center justify-center gap-9 hover:shadow-lg transition, cursor-pointer">
+          <img src="./Images/personal.svg" alt="personal" class="w-14 h-14 object-contain" />
+          <div class="font-semibold text-slate-900">Personal Development</div>
+          <div class="text-sm text-slate-500 font-semibold">22 Courses</div>
+        </div>
+
+        <div
+          class="bg-white rounded-xl p-4 text-center shadow-sm h-[250px] flex flex-col items-center justify-center gap-12 hover:shadow-lg transition, cursor-pointer">
+          <img src="./Images/it.svg" alt="it" class="w-14 h-14 object-contain" />
+          <div class="font-semibold text-slate-900">IT and Software</div>
+          <div class="text-sm text-slate-500 font-semibold">110 Courses</div>
+        </div>
+
+        <div
+          class="bg-white rounded-xl p-4 text-center shadow-sm h-[250px] flex flex-col items-center justify-center gap-12 hover:shadow-lg transition, cursor-pointer">
+          <img src="./Images/graphic.svg" alt="graphic" class="w-14 h-14 object-contain" />
+          <div class="font-semibold text-slate-900">Graphic Design</div>
+          <div class="text-sm text-slate-500 font-semibold">85 Courses</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Subscribe section -->
+
+  <section class="py-16 h-auto">
+    <div class=" flex flex-col max-w-5xl mx-auto px-6 h-full gap-y-16 ">
+      <div
+        class="relative rounded-2xl p-18 bg-gradient-to-r from-[#00B3FF] via-[#8885FC] to-[#E441FF] text-white flex items-center justify-center gap md:flex-row items-center justify-between gap-16">
+        <div class="text-center flex flex-col text-center gap-6 md:text-left">
+          <h4 class="text-2xl font-semibold z-10">Subscribe For Get Update Every New Courses</h4>
+          <p class="text-white/90 mt-2">20k+ students daily learn with Eduvi. Subscribe for new courses.</p>
+
+          <div class="flex w-full">
+            <input class="flex-1 px-4 py-3 rounded-l-lg text-white bg-white/40 border-white"
+              placeholder="enter your email">
+            <button class="px-5 py-3 rounded-r-lg bg-[#0E38CD] text-white font-semibold">Subscribe</button>
+          </div>
+
+          <div> <img src="./Images/left profile.svg" class="hidden lg:block lg:absolute w-36 bottom-10 left-6"></div>
+          <div> <img src="./Images/right profile.svg" class="hidden lg:block lg:absolute w-36 bottom-10 right-6"></div>
+          <div> <img src="./Images/polytop.svg" class="hidden lg:block lg:absolute w-16 bottom-70 right-140 z-1"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative">
+      <div> <img src="./Images/polyright.svg" class="hidden xl:block xl:absolute w-16 bottom--20 right-40"></div>
+      <div> <img src="./Images/polyright.svg" class="hidden xl:block xl:absolute w-16 left-76"></div>
+    </div>
+  </section>
+
+
+  <!-- Testimonial section -->
+
+  <section class=" flex flex-col h-auto bg-gradient-to-b from-[#FFFFFF] to-[#D9ECFF] pt-18 pb-18">
+    <img src="./Images/video.svg" class="w-[800px] mx-auto items-center cursor-pointer">
+
+    <div class="text-center mb-6 pt-20">
+      <h2 class="text-4xl font-semibold text-black text-indigo-600">Testimonials</h2>
+      <h2 class="text-[#4E596B] mt-2 tracking-wider font-semibold">What our student say about us</h2>
+    </div>
+    <div class="py-12 mx-auto px-6 text-center">
+
+      <div class="grid grid-cols-1 md:grid-cols-3 max-w-7xl gap-6">
+
+        <div class="relative bg-white rounded-xs p-12 shadow-sm">
+          <div class="hidden xl:block xl:absolute w-16 bottom-50 right-44"> <img src="./Images/profile.svg" alt="">
+          </div>
+          <p class="text-slate-500">“Such an amazing traniner and easily understand the entire
+            syllabus, and the guidence will be super and good to the way of explaning.”</p>
+          <div class=" flex mt-4 text-sm text-slate-500"> <img src="./Images/ratings.svg" alt=""></div>
+        </div>
+
+        <div class="relative bg-white rounded-xs p-12 shadow-sm">
+          <div class="hidden xl:block xl:absolute w-16 bottom-50 right-44"> <img src="./Images/profile.svg" alt="">
+          </div>
+          <p class="text-slate-500">“Such an amazing traniner and easily understand the entire
+            syllabus, and the guidence will be super and good to the way of explaning.”</p>
+          <div class=" flex mt-4 text-sm text-slate-500"> <img src="./Images/ratings.svg" alt=""></div>
+        </div>
+
+        <div class="relative bg-white rounded-xs p-12 shadow-sm">
+          <div class="hidden xl:block xl:absolute w-16 bottom-50 right-44"> <img src="./Images/profile.svg" alt="">
+          </div>
+          <p class="text-slate-500">“Such an amazing traniner and easily understand the entire
+            syllabus, and the guidence will be super and good to the way of explaning.”</p>
+          <div class=" flex mt-4 text-sm text-slate-500"> <img src="./Images/ratings.svg" alt=""></div>
+        </div>
+      </div>
+    </div>
+    </div>
+    <div class=" flex  justify-end"> <img src="./Images/pagination.svg" alt=""></div>
+  </section>
+
+  <!-- Footer Section  -->
+
+  <footer class="bg-gradient-to-r from-[#931BBD] to-[#477AE3] text-black">
+    <div class=" px-6 py-12">
+      <div class="flex justify-between flex-wrap gap-26 px-14">
+        <div>
+          <div class="items-center gap-3">
+            <div class="items-center gap-3">
+              <img src="./Images/logo3.png" alt="" class="w-40 h-20 items-center justify-center opacity-90">
+            </div>
+          </div>
+          <span class="lg:text-black mt-4 text-sm">SSri Jagannath Nivas,8-1-164/345/A/1,<br>
+            Pragati Colony, Mailardevpally, Nawab <br>
+            Saheb Kunta, Hyd, 500005</span>
+        </div>
+
+        <div>
+          <h4 class="font-semibold mb-3">Classes</h4>
+          <ul class="text-black space-y-2 text-sm">
+            <li>Classroom courses</li>
+            <li>Virtual classroom courses</li>
+            <li>E-learning courses</li>
+            <li>Video Courses</li>
+            <li>Offline Courses</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-semibold mb-3">Community</h4>
+          <ul class="text-black space-y-2 text-sm">
+            <li>Learners</li>
+            <li>Parteners</li>
+            <li>Developers</li>
+            <li>Transactions</li>
+            <li>Blog</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-semibold mb-3">Quick links</h4>
+          <ul class="text-black space-y-2 text-sm">
+            <li>Home</li>
+            <li>Professional Education</li>
+            <li>Courses</li>
+            <li>Admissions</li>
+            <li>Testimonial</li>
+            <li>Programs</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-semibold mb-3">More</h4>
+          <ul class="text-black space-y-2 text-sm">
+            <li>Press</li>
+            <li>Investors</li>
+            <li>Terms</li>
+            <li>Privacy</li>
+            <li>Help</li>
+            <li>Contact</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class=" flex justify-center"> <img src="./Images/social.svg" class="w-80 cursor-pointer"></div>
+
+      <div class="mt-2 text-center text-white/80 text-sm"> 2024 AskmeIdentity . All rights reserved</div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
